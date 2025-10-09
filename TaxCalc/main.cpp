@@ -26,6 +26,8 @@ void StartTax()
     cin >> tax;
     double result = PriceTax(num, tax);
     cout << fixed << setprecision(2) << result << endl;
+
+    system("pause");
 }
 
 int main(void)
